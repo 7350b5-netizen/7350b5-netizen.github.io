@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://rayimagestudio.com/</loc>
-    <lastmod>2026-06-16</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://rayimagestudio.com/hospitality.html</loc>
@@ -199,5 +199,9 @@
   <url>
     <loc>https://rayimagestudio.com/gupu-yisha/puzzles/yanche.html</loc>
     <lastmod>2026-12-31</lastmod>
+  </url>
+  <url>
+    <loc>https://rayimagestudio.com/pricing.html</loc>
+    <lastmod>2027-01-01</lastmod>
   </url>
 </urlset>
