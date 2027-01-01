@@ -554,3 +554,108 @@ a.trust-rating:focus-visible{outline:1px solid #d8be91;outline-offset:6px}
 
 .gallery-page .subhero div{max-width:1000px}
 .gallery-page .subhero h1{font-size:clamp(32px,4.2vw,60px);letter-spacing:.02em;text-wrap:balance}
+
+
+/* Official brand: black, metallic gold, ivory */
+:root{
+ --paper:#f3efe6;--white:#faf8f2;--ink:#171614;--muted:#625d54;--line:#d9d0c0;
+ --dark:#111111;--olive:#6f5533;--accent:#815f35;--gold:#c5a16d;--gold-light:#e5d2ad;
+ --metallic:linear-gradient(110deg,#b99765 0%,#e8d7b5 28%,#c5a16d 52%,#efdfc1 75%,#b28f60 100%);
+}
+::selection{background:#c5a16d;color:#111}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #a7804c;outline-offset:4px}
+.concept{background:#111;color:#d6c7ae}
+header{background:#111;color:#f3efe6;border-bottom:1px solid #4b4030}
+.brand{gap:14px}
+.brand-logo{display:block;width:57px;height:54px;object-fit:contain;flex:none}
+.brand b{font-weight:500;color:#dfc69e;letter-spacing:.16em}
+.brand small{color:#c5a16d;letter-spacing:.28em;margin-top:6px}
+nav a{color:#e9e3d8}
+nav a:hover{color:#e5c999}
+.nav .cta,.btn{background:#111;color:#f3efe6;border-color:#111;transition:background .2s,color .2s,border-color .2s}
+.nav .cta,.hero .btn,.hero-actions .btn:not(.light){background:var(--metallic);border-color:#c5a16d;color:#17140f;font-weight:500}
+.btn:hover,.nav .cta:hover{background:#c5a16d;border-color:#c5a16d;color:#111}
+.btn.outline{background:transparent;color:var(--ink);border-color:#a88b63}
+.btn.outline:hover{background:#111;color:#f3efe6;border-color:#111}
+.hero{background:#111;color:#f3efe6;position:relative}
+.hero-top{position:relative}
+.hero .eyebrow,.page-head .eyebrow,.thanks-panel .eyebrow{letter-spacing:.2em}
+.hero .eyebrow{color:#c5a16d}
+.hero h1{color:#f3efe6}
+.hero h1 span{color:#d8bb8e;background:var(--metallic);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.hero-intro{padding-left:32px;border-left:1px solid #6c593e}
+.hero-intro p{color:#d5cfc4}
+.hero-intro .textlink{color:#dfc69e}
+.hero-image{background:#211f1b;border-bottom:0}
+.hero-image:after{background:linear-gradient(180deg,rgba(17,17,17,.35) 0,transparent 22%,transparent 42%,rgba(17,17,17,.78) 100%);inset:0}
+.hero-actions .btn.light{background:rgba(17,17,17,.55);color:#f3efe6;border-color:rgba(243,239,230,.75)}
+.hero-actions .btn.light:hover{background:#f3efe6;color:#111}
+.eyebrow .num{color:var(--accent)}
+.trust,.trust + *{scroll-margin-top:0}
+.trust{background:#191817;color:#f3efe6;border-top:1px solid #3a3227}
+.trust-item{border-left-color:#494032}
+.trust-item small{color:#c5a16d}
+.trust-stars,.trust-rating-score strong{color:#d8bb8e}
+.service svg{color:#856438}
+.service:hover{background:#f0e9dc;border-color:#b99b70}
+.service.game{border-color:#3d3428}
+.service.game svg,.service.game .num{color:#d8bb8e}
+.service.game p,.service.game .bottom{color:#c9c2b6}
+.service.game:hover{background:#211e19;border-color:#896e49}
+.about p{color:#615b52}
+#portfolio{background:#eae4d8}
+.digital,.digital.web{background:#d8cbb7}
+.digital.games{background:#24211d}
+.phone{border-color:#171614}
+.tabs button[aria-selected=true]:after{background:#9b7848}
+.plan.featured{border-color:#806844;box-shadow:0 12px 30px rgba(17,17,17,.1)}
+.plan.featured .tier,.plan.featured .amount{color:#dfc69e}
+.featured p,.featured .unit{color:#c9c2b6}
+.featured ul{border-color:#453d31}
+.featured .btn{background:var(--metallic);border-color:#c5a16d;color:#17140f}
+.featured .btn:hover{background:#f3efe6;color:#111}
+.license{background:#e9e2d5}
+.maintenance-head h3{color:var(--ink)}
+.maint-grid{background:#faf8f2}
+.mp{color:#171614}
+.step{border-top-color:#b99b70}
+input:focus,select:focus,textarea:focus{border-color:#9b7848;box-shadow:0 0 0 2px rgba(197,161,109,.25)}
+.checks input:checked+span{background:#111;border-color:#111;color:#f3efe6}
+.consent input{accent-color:#815f35}
+#status{color:#6f5533}
+#contact{background:#111;color:#f3efe6;border-bottom:1px solid #3b3328}
+#contact p,#contact small{color:#c5bbaa}
+#contact .eyebrow{color:#c5a16d}
+#contact a:hover{color:#e5c999}
+footer{background:#111;color:#f3efe6;border-top:1px solid #3b3328}
+#contact+footer{border-top:0}
+.footer-top{border-bottom-color:#3b3328;align-items:center}
+.footer .brand-logo,.footer-top .brand-logo{width:72px;height:69px}
+.footer-top p{color:#c5bbaa}
+.footer-links a:hover{color:#e5c999}
+.footer-bottom{color:#b8afa1}
+.pricing-page .page-head{padding-bottom:12px}
+.pricing-page .page-head:after{content:"";display:block;width:64px;height:2px;background:linear-gradient(90deg,#8c6b40,#d8bf96);margin-top:26px}
+.gallery-page .subhero{border-bottom:1px solid #806844}
+.gallery-page .subhero.subhero{background:linear-gradient(90deg,rgba(17,17,17,.94),rgba(17,17,17,.65),rgba(17,17,17,.15)),url("assets/commercial/design-direction-1.png") center/cover}
+.gallery-page .subhero.hospitality-hero{background:linear-gradient(90deg,rgba(17,17,17,.94),rgba(17,17,17,.65),rgba(17,17,17,.15)),url("assets/works/butterfly-valley/15.jpg") center/cover}
+.gallery-page .subhero.restaurant-hero{background:linear-gradient(90deg,rgba(17,17,17,.94),rgba(17,17,17,.65),rgba(17,17,17,.15)),url("assets/works/bbq/02.jpg") center/cover}
+.gallery-page .subhero .eyebrow{color:#dfc69e}
+.gallery-cta{background:#111;color:#f3efe6}
+.gallery-cta .btn{background:var(--metallic);border-color:#c5a16d;color:#111}
+.gallery-cta .btn.outline{background:transparent;border-color:#bda47e;color:#f3efe6}
+.gallery-cta .btn:hover{background:#f3efe6;color:#111}
+.thanks-actions .primary{background:#111;color:#f3efe6;border-color:#111}
+@media(max-width:700px){
+ .brand{gap:10px}
+ .brand-logo{width:43px;height:41px}
+ .brand b{font-size:18px;letter-spacing:.1em}
+ .brand small{font-size:11px}
+ .menu{color:#f3efe6;border-color:#806b4d;background:transparent}
+ nav#menu{background:#111;color:#f3efe6;border:1px solid #5c4e38;top:72px}
+ nav#menu a{border-bottom-color:#393127}
+ header{position:relative}
+ .hero-intro{border-left:0;padding-left:0}
+ .footer .brand-logo,.footer-top .brand-logo{width:58px;height:55px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
