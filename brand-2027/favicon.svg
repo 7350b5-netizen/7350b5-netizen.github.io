@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="200" height="200" viewBox="0 0 200 200" shape-rendering="geometricPrecision"><rect width="200" height="200" rx="0" fill="#111111"/><svg x="15" y="18.9" width="170" height="162.2" viewBox="11.875 8.5 176.875 168.75"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+ width="40mm" height="38.16mm" viewBox="11.875 8.5 176.875 168.75"
+ preserveAspectRatio="xMidYMid meet" shape-rendering="geometricPrecision" color-interpolation="sRGB"><defs><path id="logoShape" d="M 16 13
+L 16 172.75
+L 184.25 172.75
+L 184.75 171.625
+L 138.875 146.25
+L 138.75 48
+L 129.125 48
+L 129.125 145
+L 128.375 145.625
+L 114.625 145.875
+L 79 106.375
+C 79.4 106.208 86.041 103.303 88.587 100.705
+C 91.133 98.106 93.033 94.898 94.3 91.376
+C 95.566 87.853 96.2 84.016 96.212 80.158
+C 96.224 76.301 95.615 72.424 94.397 68.822
+C 93.179 65.22 91.331 61.922 88.991 59.051
+C 86.65 56.18 83.824 53.727 80.673 51.781
+C 77.523 49.834 74.049 48.43 70.411 47.527
+C 66.772 46.624 62.97 46.18 59.158 45.975
+C 55.347 45.771 51.522 45.806 47.746 45.862
+C 43.97 45.918 37.558 45.875 36.625 45.875
+C 36.15 45.92 35.62 46.18 35.42 46.72
+C 35.18 47.38 35.5 48.15 36.625 48.75
+C 37.558 48.8 42.735 49.466 46 49.657
+C 49.265 49.848 52.628 49.994 55.962 50.301
+C 59.296 50.609 62.601 51.076 65.75 51.907
+C 68.899 52.739 71.89 53.974 74.607 55.64
+C 77.324 57.306 79.768 59.375 81.828 61.771
+C 83.888 64.167 85.565 66.89 86.747 69.865
+C 87.928 72.841 88.616 76.068 88.82 79.355
+C 89.023 82.642 88.743 85.988 87.99 89.203
+C 87.236 92.418 86.01 95.501 84.32 98.26
+C 82.631 101.02 78.208 105.108 77.875 105.375
+C 76.95 104.46 75.95 103.2 74.85 102.05
+C 74.25 101.43 73.55 101.08 72.7 101.05
+L 64.2 100.82
+C 63.58 100.8 63.3 101.13 63.34 101.62
+C 63.37 101.93 63.51 102.18 63.75 102.45
+L 122.5 165.25
+L 128.375 168.375
+L 122.5 167.25
+L 22.375 166.875
+L 22.375 18.25
+L 169.375 18.25
+L 171.875 156.375
+C 172.05 156.7 172.35 156.75 172.625 156.625
+C 172.95 156.48 173.125 156.1 173.125 155.5
+L 174.625 13
+Z"/><path id="iFace" d="M129.125 48 L138.75 48 L138.875 146.25 L128.375 145.625 L129.125 145 Z"/><path id="wedgeRegion" d="M114.625 145.875 L138.875 146.25 L184.75 171.625 L184.25 172.75 L128.375 168.375 Z"/><clipPath id="masterClip" clipPathUnits="userSpaceOnUse"><use xlink:href="#logoShape"/></clipPath><clipPath id="wedgeClip" clipPathUnits="userSpaceOnUse"><use xlink:href="#wedgeRegion"/></clipPath><linearGradient id="baseGold" gradientUnits="userSpaceOnUse" x1="16" y1="13" x2="184.75" y2="172.75"><stop offset="0" stop-color="#e5cfa8"/><stop offset="0.17" stop-color="#fff3dc"/><stop offset="0.36" stop-color="#c9a66f"/><stop offset="0.54" stop-color="#f1ddba"/><stop offset="0.70" stop-color="#9b794c"/><stop offset="0.86" stop-color="#e2c493"/><stop offset="1" stop-color="#715338"/></linearGradient><linearGradient id="topFrame" gradientUnits="userSpaceOnUse" x1="16" y1="15.5" x2="174.625" y2="15.5"><stop offset="0" stop-color="#d7b984"/><stop offset="0.18" stop-color="#fff3d8"/><stop offset="0.46" stop-color="#e6c99b"/><stop offset="0.72" stop-color="#b18c58"/><stop offset="0.91" stop-color="#f3ddba"/><stop offset="1" stop-color="#c7a26f"/></linearGradient><linearGradient id="leftFrame" gradientUnits="userSpaceOnUse" x1="19" y1="13" x2="19" y2="172.75"><stop offset="0" stop-color="#f7e5c6"/><stop offset="0.32" stop-color="#c6a16c"/><stop offset="0.61" stop-color="#8a6942"/><stop offset="0.82" stop-color="#d9ba86"/><stop offset="1" stop-color="#fff0d2"/></linearGradient><linearGradient id="bottomFrame" gradientUnits="userSpaceOnUse" x1="16" y1="169.5" x2="128.375" y2="169.5"><stop offset="0" stop-color="#f6e3c3"/><stop offset="0.28" stop-color="#d6b781"/><stop offset="0.58" stop-color="#f9ead0"/><stop offset="0.82" stop-color="#b58d58"/><stop offset="1" stop-color="#e8c99b"/></linearGradient><linearGradient id="rightFrame" gradientUnits="userSpaceOnUse" x1="171.9" y1="13" x2="171.9" y2="157"><stop offset="0" stop-color="#f1dab2"/><stop offset="0.24" stop-color="#c7a36e"/><stop offset="0.55" stop-color="#f5dfbc"/><stop offset="0.78" stop-color="#8e6b43"/><stop offset="1" stop-color="#5e452f"/></linearGradient><linearGradient id="rBowl" gradientUnits="userSpaceOnUse" x1="35" y1="46" x2="95" y2="104"><stop offset="0" stop-color="#fff8e9"/><stop offset="0.18" stop-color="#f2dec0"/><stop offset="0.41" stop-color="#c7a16b"/><stop offset="0.57" stop-color="#8b683e"/><stop offset="0.74" stop-color="#d1ae76"/><stop offset="0.91" stop-color="#fff0d3"/><stop offset="1" stop-color="#c19b67"/></linearGradient><linearGradient id="rSheen" gradientUnits="userSpaceOnUse" x1="47" y1="45" x2="82" y2="103"><stop offset="0" stop-color="#ffffff" stop-opacity="0.45"/><stop offset="0.35" stop-color="#ffffff" stop-opacity="0.08"/><stop offset="0.64" stop-color="#fff1d2" stop-opacity="0.28"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient><linearGradient id="diagonalGold" gradientUnits="userSpaceOnUse" x1="64" y1="101" x2="128.5" y2="169"><stop offset="0" stop-color="#c9a36d"/><stop offset="0.17" stop-color="#e1c18f"/><stop offset="0.47" stop-color="#fff1d5"/><stop offset="0.67" stop-color="#f7e6c8"/><stop offset="0.87" stop-color="#c6a06a"/><stop offset="1" stop-color="#9b7649"/></linearGradient><linearGradient id="iVertical" gradientUnits="userSpaceOnUse" x1="133.8" y1="48" x2="133.8" y2="146.25"><stop offset="0" stop-color="#fff8ec"/><stop offset="0.18" stop-color="#f5e4c8"/><stop offset="0.48" stop-color="#e5c698"/><stop offset="0.70" stop-color="#bd925d"/><stop offset="0.87" stop-color="#8c673e"/><stop offset="1" stop-color="#cda975"/></linearGradient><linearGradient id="iSheen" gradientUnits="userSpaceOnUse" x1="128.4" y1="96" x2="139.1" y2="96"><stop offset="0" stop-color="#7a5937" stop-opacity="0.16"/><stop offset="0.28" stop-color="#fff7e5" stop-opacity="0.22"/><stop offset="0.55" stop-color="#ffffff" stop-opacity="0.34"/><stop offset="0.82" stop-color="#f5dcae" stop-opacity="0.05"/><stop offset="1" stop-color="#5d432d" stop-opacity="0.23"/></linearGradient><linearGradient id="wedgeGold" gradientUnits="userSpaceOnUse" x1="114.6" y1="148" x2="184.75" y2="171.7"><stop offset="0" stop-color="#6e5134"/><stop offset="0.17" stop-color="#8d6a40"/><stop offset="0.38" stop-color="#c6a36f"/><stop offset="0.60" stop-color="#f0dcb9"/><stop offset="0.78" stop-color="#fff5df"/><stop offset="0.91" stop-color="#d4b17b"/><stop offset="1" stop-color="#b28b55"/></linearGradient><linearGradient id="wedgeTopDepth" gradientUnits="userSpaceOnUse" x1="115" y1="146" x2="144" y2="155"><stop offset="0" stop-color="#3e2d1f" stop-opacity="0.62"/><stop offset="0.55" stop-color="#76593a" stop-opacity="0.32"/><stop offset="1" stop-color="#f8e4bf" stop-opacity="0"/></linearGradient><linearGradient id="reflectionGold" gradientUnits="userSpaceOnUse" x1="129" y1="146" x2="139" y2="169"><stop offset="0" stop-color="#fff8e9" stop-opacity="0.78"/><stop offset="0.28" stop-color="#f2d9ad" stop-opacity="0.52"/><stop offset="0.62" stop-color="#bd945f" stop-opacity="0.24"/><stop offset="1" stop-color="#6d5135" stop-opacity="0"/></linearGradient><radialGradient id="darkBackdrop" gradientUnits="userSpaceOnUse" cx="100" cy="90" r="125"><stop offset="0" stop-color="#1b1b1b"/><stop offset="0.66" stop-color="#111111"/><stop offset="1" stop-color="#090909"/></radialGradient></defs><use xlink:href="#logoShape" fill="url(#baseGold)"/><g clip-path="url(#masterClip)"><rect x="16" y="13" width="158.625" height="5.4" fill="url(#topFrame)"/><rect x="16" y="13" width="6.5" height="159.8" fill="url(#leftFrame)"/><rect x="16" y="166.6" width="112.5" height="6.3" fill="url(#bottomFrame)"/><path d="M169.2 13 H174.8 L173.2 156.2 C173.1 157.0 172.5 157.5 171.8 157.0 L169.2 18.2 Z" fill="url(#rightFrame)"/><path d="M29 40 H101 V111 H86 L80 107 H62 V99 H29 Z" fill="url(#rBowl)"/><path d="M63.5 101.0 L72.8 101.2 L123.8 160.1 L119.2 163.7 L65.2 105.8 Z" fill="url(#diagonalGold)" opacity="0.58"/><use xlink:href="#iFace" fill="url(#iVertical)"/><use xlink:href="#iFace" fill="url(#iSheen)"/><use xlink:href="#wedgeRegion" fill="url(#wedgeGold)"/><path d="M129.15 145.85 L138.85 146.18 L138.45 170.10 L129.55 169.35 Z"
+        fill="url(#reflectionGold)" opacity="0.86" clip-path="url(#wedgeClip)"/><path d="M132.0 146.1 L135.7 146.2 L135.5 168.6 L132.2 168.6 Z"
+        fill="url(#reflectionGold)" opacity="0.38" clip-path="url(#wedgeClip)"/></g></svg></svg>

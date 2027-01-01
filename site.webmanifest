@@ -1,0 +1,20 @@
+{
+  "name": "叡影攝影工作室 Ray Image Studio",
+  "short_name": "叡影攝影工作室",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#f3efe6",
+  "theme_color": "#111111",
+  "icons": [
+    {
+      "src": "https://ray-studio-preview.7350b5.workers.dev/android-chrome-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://ray-studio-preview.7350b5.workers.dev/android-chrome-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
